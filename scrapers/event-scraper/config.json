@@ -1,0 +1,6 @@
+{
+    "year": 2026,
+    "timer_backend_url": "http://timer-backend:3001",
+    "imsa_event_url": "https://www.imsa.com/competitors/2026-imsa-weathertech-sportscar-championship-event-information/",
+    "run_interval_hours": 24
+}

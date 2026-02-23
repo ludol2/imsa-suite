@@ -1,0 +1,155 @@
+.timer-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.2s;
+}
+
+    .timer-card.type-session {
+        border-top: 3px solid var(--session);
+    }
+
+    .timer-card.type-custom {
+        border-top: 3px solid var(--custom);
+    }
+
+    .timer-card.status-live {
+        box-shadow: 0 0 16px rgba(34,197,94,0.25);
+        border-color: var(--live);
+    }
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.card-badges {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.type-badge-session {
+    background: rgba(0,212,255,0.15);
+    color: var(--session);
+}
+
+.type-badge-custom {
+    background: rgba(255,107,53,0.15);
+    color: var(--custom);
+}
+
+.status-badge-upcoming {
+    background: rgba(255,255,255,0.07);
+    color: var(--muted);
+}
+
+.status-badge-live {
+    background: rgba(34,197,94,0.2);
+    color: var(--live);
+}
+
+.status-badge-done {
+    background: rgba(107,114,128,0.2);
+    color: var(--done);
+}
+
+.btn-delete {
+    background: none;
+    border: none;
+    color: var(--muted);
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    transition: color 0.2s, background 0.2s;
+}
+
+    .btn-delete:hover {
+        color: #ef4444;
+        background: rgba(239,68,68,0.1);
+    }
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--text);
+}
+
+.card-subtitle {
+    font-size: 0.85rem;
+    color: var(--muted);
+}
+
+.card-datetime {
+    font-size: 0.8rem;
+    color: var(--muted);
+    font-style: italic;
+}
+
+.countdown {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.time-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 52px;
+}
+
+.time-val {
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--accent);
+    line-height: 1;
+}
+
+    .time-val.seconds {
+        color: var(--text);
+    }
+
+.time-lbl {
+    font-size: 0.6rem;
+    color: var(--muted);
+    letter-spacing: 1px;
+    margin-top: 2px;
+}
+
+.time-sep {
+    font-size: 1.8rem;
+    color: var(--border);
+    font-family: 'Share Tech Mono', monospace;
+    margin-bottom: 12px;
+}
+
+.countdown-done {
+    font-size: 0.9rem;
+    color: var(--done);
+    font-style: italic;
+}
+
+.card-desc {
+    font-size: 0.8rem;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    padding-top: 8px;
+}

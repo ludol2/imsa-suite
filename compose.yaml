@@ -1,0 +1,35 @@
+﻿services:
+  backend:
+    build: ./backend
+    container_name: imsa-backend
+    volumes:
+      - /volume1/docker/imsa/database:/app/database
+    ports:
+      - "5003:5000"
+    environment:
+      - DB_PATH=/app/database/imsa.db
+    restart: unless-stopped
+  timer-backend:
+    build: ./timer-backend    # ← this folder must exist at the same level as docker-compose.yml
+    container_name: imsa-timer-backend
+    ports:
+      - "3002:3001"
+    restart: unless-stopped
+  timer-frontend:
+    build: ./timer-frontend
+    container_name: imsa-timer-frontend
+    ports:
+      - "3003:80"
+    depends_on:
+      - timer-backend
+    restart: unless-stopped
+  event-scraper:
+    build: ./scrapers/event-scraper
+    container_name: imsa-event-scraper
+    depends_on:
+      - timer-backend
+    volumes:
+      - /volume1/docker/imsa/logs:/app/logs
+    environment:
+      - LOG_PATH=/app/logs/event_scraper.log
+    restart: unless-stopped

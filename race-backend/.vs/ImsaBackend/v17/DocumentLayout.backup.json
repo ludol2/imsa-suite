@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\dev\\imsa-suite\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFC2A307-A486-4062-85B4-4DB4BEA66A34}|ImsaBackend.pyproj|C:\\dev\\imsa-suite\\backend\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AFC2A307-A486-4062-85B4-4DB4BEA66A34}|ImsaBackend.pyproj|solutionrelative:app.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AFC2A307-A486-4062-85B4-4DB4BEA66A34}|ImsaBackend.pyproj|C:\\dev\\imsa-suite\\backend\\seed_events.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AFC2A307-A486-4062-85B4-4DB4BEA66A34}|ImsaBackend.pyproj|solutionrelative:seed_events.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "app.py",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\backend\\app.py",
+              "RelativeDocumentMoniker": "app.py",
+              "ToolTip": "C:\\dev\\imsa-suite\\backend\\app.py",
+              "RelativeToolTip": "app.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-02-22T21:00:29.108Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "seed_events.py",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\backend\\seed_events.py",
+              "RelativeDocumentMoniker": "seed_events.py",
+              "ToolTip": "C:\\dev\\imsa-suite\\backend\\seed_events.py",
+              "RelativeToolTip": "seed_events.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-02-22T20:58:39.03Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\race-backend",
+    "\\race-frontend\\public",
+    "\\race-frontend\\src",
+    "\\race-frontend\\src\\components",
+    "\\scrapers\\timing-scraper",
+    "\\timer-frontend\\public"
+  ],
+  "SelectedNode": "\\race-backend",
+  "PreviewInSolutionExplorer": false
+}

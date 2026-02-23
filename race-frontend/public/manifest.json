@@ -1,0 +1,8 @@
+{
+    "short_name": "IMSA Report",
+    "name": "IMSA GTD Weekend Report",
+    "start_url": ".",
+    "display": "standalone",
+    "theme_color": "#0f0f0f",
+    "background_color": "#0f0f0f"
+}

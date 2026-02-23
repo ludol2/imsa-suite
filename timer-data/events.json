@@ -1,0 +1,32 @@
+[
+    {
+        "id": "1",
+        "title": "GTD Practice 1",
+        "subtitle": "Sebring International Raceway",
+        "date": "2026-03-19T10:00:00Z",
+        "type": "session",
+        "source": "imsa",
+        "description": "IMSA GTD Practice 1 – Sebring 12H",
+        "createdAt": "2026-02-22T00:00:00Z"
+    },
+    {
+        "id": "2",
+        "title": "GTD Qualifying",
+        "subtitle": "Sebring International Raceway",
+        "date": "2026-03-20T15:30:00Z",
+        "type": "session",
+        "source": "imsa",
+        "description": "IMSA GTD Qualifying – Sebring 12H",
+        "createdAt": "2026-02-22T00:00:00Z"
+    },
+    {
+        "id": "3",
+        "title": "Sebring 12 Hours Race",
+        "subtitle": "Sebring International Raceway",
+        "date": "2026-03-21T10:40:00Z",
+        "type": "session",
+        "source": "imsa",
+        "description": "IMSA Sebring 12H Race Start",
+        "createdAt": "2026-02-22T00:00:00Z"
+    }
+]

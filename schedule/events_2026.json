@@ -1,0 +1,314 @@
+{
+    "season": 2026,
+    "gtd_excluded": [ "Detroit Grand Prix" ],
+    "events": [
+        {
+            "name": "Rolex 24 At Daytona",
+            "track": "Daytona International Speedway",
+            "location": "Daytona Beach, FL",
+            "timezone": "America/New_York",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-01-22",
+                    "time": "13:05"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-01-23",
+                    "time": "08:35"
+                },
+                {
+                    "type": "Practice 3",
+                    "date": "2026-01-23",
+                    "time": "22:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-01-24",
+                    "time": "10:25"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-01-24",
+                    "time": "13:40"
+                }
+            ]
+        },
+        {
+            "name": "Sebring 12 Hours",
+            "track": "Sebring International Raceway",
+            "location": "Sebring, FL",
+            "timezone": "America/New_York",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-03-19",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-03-19",
+                    "time": "15:30"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-03-20",
+                    "time": "11:15"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-03-21",
+                    "time": "10:40"
+                }
+            ]
+        },
+        {
+            "name": "Long Beach Grand Prix",
+            "track": "Long Beach Street Circuit",
+            "location": "Long Beach, CA",
+            "timezone": "America/Los_Angeles",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-04-16",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-04-17",
+                    "time": "09:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-04-17",
+                    "time": "15:05"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-04-18",
+                    "time": "14:05"
+                }
+            ]
+        },
+        {
+            "name": "Monterey SportsCar Championship",
+            "track": "WeatherTech Raceway Laguna Seca",
+            "location": "Monterey, CA",
+            "timezone": "America/Los_Angeles",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-05-01",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-05-01",
+                    "time": "15:30"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-05-02",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-05-03",
+                    "time": "13:05"
+                }
+            ]
+        },
+        {
+            "name": "Detroit Grand Prix",
+            "track": "Detroit Street Circuit",
+            "location": "Detroit, MI",
+            "timezone": "America/Detroit",
+            "gtd": false,
+            "sessions": []
+        },
+        {
+            "name": "Watkins Glen 6 Hours",
+            "track": "Watkins Glen International",
+            "location": "Watkins Glen, NY",
+            "timezone": "America/New_York",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-06-26",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-06-26",
+                    "time": "15:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-06-27",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-06-28",
+                    "time": "10:10"
+                }
+            ]
+        },
+        {
+            "name": "Chevrolet Grand Prix at Mosport",
+            "track": "Canadian Tire Motorsport Park",
+            "location": "Bowmanville, ON",
+            "timezone": "America/Toronto",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-07-10",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-07-10",
+                    "time": "15:30"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-07-11",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-07-12",
+                    "time": "13:05"
+                }
+            ]
+        },
+        {
+            "name": "Road America 6 Hours",
+            "track": "Road America",
+            "location": "Elkhart Lake, WI",
+            "timezone": "America/Chicago",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-07-31",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-07-31",
+                    "time": "15:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-08-01",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-08-02",
+                    "time": "10:10"
+                }
+            ]
+        },
+        {
+            "name": "VIR GT Sports Car Championship",
+            "track": "Virginia International Raceway",
+            "location": "Alton, VA",
+            "timezone": "America/New_York",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-08-21",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-08-21",
+                    "time": "15:30"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-08-22",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-08-23",
+                    "time": "13:05"
+                }
+            ]
+        },
+        {
+            "name": "Indianapolis 8 Hours",
+            "track": "Indianapolis Motor Speedway",
+            "location": "Indianapolis, IN",
+            "timezone": "America/Indiana/Indianapolis",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-09-18",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-09-18",
+                    "time": "15:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-09-19",
+                    "time": "11:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-09-20",
+                    "time": "13:05"
+                }
+            ]
+        },
+        {
+            "name": "Petit Le Mans",
+            "track": "Michelin Raceway Road Atlanta",
+            "location": "Braselton, GA",
+            "timezone": "America/New_York",
+            "gtd": true,
+            "sessions": [
+                {
+                    "type": "Practice 1",
+                    "date": "2026-10-01",
+                    "time": "10:00"
+                },
+                {
+                    "type": "Practice 2",
+                    "date": "2026-10-01",
+                    "time": "15:00"
+                },
+                {
+                    "type": "Practice 3",
+                    "date": "2026-10-02",
+                    "time": "09:00"
+                },
+                {
+                    "type": "Qualifying",
+                    "date": "2026-10-02",
+                    "time": "14:00"
+                },
+                {
+                    "type": "Race",
+                    "date": "2026-10-03",
+                    "time": "11:10"
+                }
+            ]
+        }
+    ]
+}
