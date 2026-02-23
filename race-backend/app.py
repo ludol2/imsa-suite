@@ -8,6 +8,7 @@ from routes.events   import events_bp
 from routes.sessions import sessions_bp
 from routes.laps     import laps_bp
 from routes.cars     import cars_bp
+from routes.pit_analysis import pit_bp
 
 LOG_PATH = os.environ.get('LOG_PATH', '/app/logs/race_backend.log')
 os.makedirs(os.path.dirname(LOG_PATH), exist_ok=True)
@@ -28,6 +29,7 @@ app.register_blueprint(events_bp)
 app.register_blueprint(sessions_bp)
 app.register_blueprint(laps_bp)
 app.register_blueprint(cars_bp)
+app.register_blueprint(pit_bp)
 
 @app.route('/api/health')
 def health():
