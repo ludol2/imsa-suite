@@ -3,24 +3,20 @@
   "WorkspaceRootPath": "C:\\dev\\imsa-suite\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-backend\\routes\\pit_analysis.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-backend\\routes\\pit_analysis.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\components\\LapTimeChart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\components\\LapTimeChart.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-backend\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-backend\\app.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\components\\SectorAnalysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\components\\SectorAnalysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitStopDetail.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\components\\PitStopDetail.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\components\\Leaderboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\components\\Leaderboard.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitAnalysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\components\\PitAnalysis.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\api.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\dev\\imsa-suite\\race-frontend\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:race-frontend\\src\\App.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,71 +26,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "pit_analysis.py",
-              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-backend\\routes\\pit_analysis.py",
-              "RelativeDocumentMoniker": "race-backend\\routes\\pit_analysis.py",
-              "ToolTip": "C:\\dev\\imsa-suite\\race-backend\\routes\\pit_analysis.py",
-              "RelativeToolTip": "race-backend\\routes\\pit_analysis.py",
-              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-02-23T19:47:36.752Z",
+              "DocumentIndex": 2,
+              "Title": "Leaderboard.js",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\Leaderboard.js",
+              "RelativeDocumentMoniker": "race-frontend\\src\\components\\Leaderboard.js",
+              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\Leaderboard.js",
+              "RelativeToolTip": "race-frontend\\src\\components\\Leaderboard.js",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowE8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-26T20:48:32.3Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "app.py",
-              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-backend\\app.py",
-              "RelativeDocumentMoniker": "race-backend\\app.py",
-              "ToolTip": "C:\\dev\\imsa-suite\\race-backend\\app.py",
-              "RelativeToolTip": "race-backend\\app.py",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
-              "WhenOpened": "2026-02-23T19:25:53.04Z",
+              "Title": "SectorAnalysis.js",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\SectorAnalysis.js",
+              "RelativeDocumentMoniker": "race-frontend\\src\\components\\SectorAnalysis.js",
+              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\SectorAnalysis.js",
+              "RelativeToolTip": "race-frontend\\src\\components\\SectorAnalysis.js",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwDAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-02-26T20:17:02.16Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PitStopDetail.js",
-              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitStopDetail.js",
-              "RelativeDocumentMoniker": "race-frontend\\src\\components\\PitStopDetail.js",
-              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitStopDetail.js",
-              "RelativeToolTip": "race-frontend\\src\\components\\PitStopDetail.js",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCIAAAAMAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "LapTimeChart.js",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\LapTimeChart.js",
+              "RelativeDocumentMoniker": "race-frontend\\src\\components\\LapTimeChart.js",
+              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\LapTimeChart.js",
+              "RelativeToolTip": "race-frontend\\src\\components\\LapTimeChart.js",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-02-23T19:12:15.109Z",
+              "WhenOpened": "2026-02-26T20:05:23.059Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "PitAnalysis.js",
-              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitAnalysis.js",
-              "RelativeDocumentMoniker": "race-frontend\\src\\components\\PitAnalysis.js",
-              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\components\\PitAnalysis.js",
-              "RelativeToolTip": "race-frontend\\src\\components\\PitAnalysis.js",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "App.js",
+              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\App.js",
+              "RelativeDocumentMoniker": "race-frontend\\src\\App.js",
+              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\App.js",
+              "RelativeToolTip": "race-frontend\\src\\App.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-02-23T19:11:47.448Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "api.js",
-              "DocumentMoniker": "C:\\dev\\imsa-suite\\race-frontend\\src\\api.js",
-              "RelativeDocumentMoniker": "race-frontend\\src\\api.js",
-              "ToolTip": "C:\\dev\\imsa-suite\\race-frontend\\src\\api.js",
-              "RelativeToolTip": "race-frontend\\src\\api.js",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
-              "WhenOpened": "2026-02-23T19:06:31.341Z",
+              "WhenOpened": "2026-02-26T20:03:17.212Z",
               "EditorCaption": ""
             }
           ]

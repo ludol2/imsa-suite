@@ -1,12 +1,10 @@
 {
   "ExpandedNodes": [
     "",
-    "\\race-backend\\routes",
     "\\race-frontend",
     "\\race-frontend\\public",
     "\\race-frontend\\src",
     "\\race-frontend\\src\\components"
   ],
-  "SelectedNode": "\\race-frontend\\src\\components\\LapTimeChart.js",
   "PreviewInSolutionExplorer": false
 }
