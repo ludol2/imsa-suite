@@ -45,12 +45,12 @@ export default function PitSummary({ sessionId, activeClass }) {
     const avgPit = arr => arr.length ? (arr.reduce((s, r) => s + r.avg_pit_sec, 0) / arr.length).toFixed(1) : '—';
 
     const chartData = [...data]
-        .sort((a, b) => a.avg_total_loss_sec - b.avg_total_loss_sec)
+        .sort((a, b) => (a.avg_total_loss_sec ?? 0) - (b.avg_total_loss_sec ?? 0))
         .map(d => ({
             name: `#${d.car_number}`,
-            'Pit Time': +d.avg_pit_sec.toFixed(2),
-            'In Δ': +d.avg_in_delta_sec.toFixed(2),
-            'Out Δ': +d.avg_out_delta_sec.toFixed(2),
+            'Pit Time': +((d.avg_pit_sec ?? 0).toFixed(2)),
+            'In Δ': +((d.avg_in_delta_sec ?? 0).toFixed(2)),
+            'Out Δ': +((d.avg_out_delta_sec ?? 0).toFixed(2)),
             class: d.class,
         }));
 
