@@ -1,4 +1,5 @@
 ﻿import React, { useState, useEffect, useCallback } from 'react';
+import useIsMobile from '../hooks/useIsMobile';
 import {
     LineChart, Line, XAxis, YAxis, Tooltip,
     Legend, ResponsiveContainer, ReferenceArea
@@ -55,6 +56,7 @@ function processLaps(raw, activeClass) {
 export default function LapTimeChart({ sessionId, activeClass, highlightCar }) {
     const [rawData, setRawData] = useState([]);
     const [mfrColors, setMfrColors] = useState({});
+    const isMobile = useIsMobile();
     const [zoom, setZoom] = useState(null);
     const [dragStart, setDragStart] = useState(null);
     const [dragEnd, setDragEnd] = useState(null);
@@ -150,7 +152,7 @@ export default function LapTimeChart({ sessionId, activeClass, highlightCar }) {
                 )}
             </div>
             <div style={styles.hint}>Click and drag to draw a zoom box</div>
-            <ResponsiveContainer width="100%" height={680}>
+            <ResponsiveContainer width="100%" height={isMobile ? 300 : 680}>
                 <LineChart
                     margin={{ top: 5, right: 30, bottom: 24, left: 55 }}
                     onMouseDown={handleMouseDown}

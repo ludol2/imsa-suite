@@ -1,4 +1,5 @@
 ﻿import React, { useState, useEffect } from 'react';
+import useIsMobile from '../hooks/useIsMobile';
 import { getPitSummary } from '../api';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, Legend, ResponsiveContainer, Cell, ReferenceLine } from 'recharts';
 
@@ -27,6 +28,7 @@ function fmtDelta(v) {
 
 export default function PitSummary({ sessionId, activeClass }) {
     const [data, setData] = useState([]);
+    const isMobile = useIsMobile();
 
     useEffect(() => {
         if (!sessionId) return;
@@ -56,7 +58,7 @@ export default function PitSummary({ sessionId, activeClass }) {
         <div>
             <div style={s.title}>Pit Stop Efficiency — Team Summary</div>
 
-            <div style={s.cards}>
+            <div style={{ ...s.cards, gridTemplateColumns: isMobile ? 'repeat(2,1fr)' : 'repeat(4,1fr)' }}>
                 <div style={s.card}>
                     <div style={s.cardLbl}>GTD Avg Loss / Stop</div>
                     <div style={s.cardVal}>{avg(gtd)}s</div>
@@ -93,6 +95,7 @@ export default function PitSummary({ sessionId, activeClass }) {
                 </ResponsiveContainer>
             </div>
 
+            <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
             <table style={s.table}>
                 <thead>
                     <tr>
@@ -120,6 +123,7 @@ export default function PitSummary({ sessionId, activeClass }) {
                     ))}
                 </tbody>
             </table>
+            </div>
         </div>
     );
 }

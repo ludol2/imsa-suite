@@ -1,4 +1,5 @@
 ﻿import React, { useState, useEffect } from 'react';
+import useIsMobile from '../hooks/useIsMobile';
 import { getPitSummary, getPitStrategy } from '../api';
 import { BarChart, Bar, XAxis, YAxis, Tooltip, ResponsiveContainer, Cell, ReferenceLine } from 'recharts';
 
@@ -20,6 +21,7 @@ const s = {
 
 export default function StrategyTool({ sessionId, activeClass }) {
     const [cars, setCars] = useState([]);
+    const isMobile = useIsMobile();
     const [carA, setCarA] = useState('');
     const [carB, setCarB] = useState('');
     const [lap, setLap] = useState(200);
@@ -56,7 +58,7 @@ export default function StrategyTool({ sessionId, activeClass }) {
     return (
         <div>
             <div style={s.title}>Undercut / Overcut Calculator</div>
-            <div style={s.grid}>
+            <div style={{ ...s.grid, gridTemplateColumns: isMobile ? '1fr' : '1fr 1fr' }}>
                 <div style={s.panel}>
                     <div style={s.pTitle}>Inputs</div>
                     <div style={s.row}>

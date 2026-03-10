@@ -31,7 +31,7 @@ export default function Leaderboard({ sessionId, activeClass, highlightCar }) {
     if (rows.length === 0) {
         return (
             <div>
-                <div style={styles.title}>LEADERBOARD — {activeClass}</div>
+                <div style={styles.title}>LEADERBOARD ï¿½ {activeClass}</div>
                 <div style={styles.noData}>No lap data for this session yet</div>
             </div>
         );
@@ -42,7 +42,8 @@ export default function Leaderboard({ sessionId, activeClass, highlightCar }) {
 
     return (
         <div>
-            <div style={styles.title}>LEADERBOARD — {activeClass}</div>
+            <div style={styles.title}>LEADERBOARDï¿½ {activeClass}</div>
+            <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
             <table style={styles.table}>
                 <thead>
                     <tr>
@@ -74,6 +75,7 @@ export default function Leaderboard({ sessionId, activeClass, highlightCar }) {
                     })}
                 </tbody>
             </table>
+            </div>
         </div>
     );
 }

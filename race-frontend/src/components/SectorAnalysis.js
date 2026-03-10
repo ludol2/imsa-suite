@@ -95,7 +95,7 @@ export default function SectorAnalysis({ sessionId, activeClass, highlightCar })
     if (maxRows === 0) {
         return (
             <div>
-                <div style={s.title}>SECTOR SCOREBOARD — {activeClass}</div>
+                <div style={s.title}>SECTOR SCOREBOARD ï¿½ {activeClass}</div>
                 <div style={s.noData}>No sector data for this session</div>
             </div>
         );
@@ -135,7 +135,8 @@ export default function SectorAnalysis({ sessionId, activeClass, highlightCar })
 
     return (
         <div>
-            <div style={s.title}>SECTOR SCOREBOARD — {activeClass}</div>
+            <div style={s.title}>SECTOR SCOREBOARDï¿½ {activeClass}</div>
+            <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
             <table style={s.table}>
                 <thead>
                     <tr>
@@ -162,6 +163,7 @@ export default function SectorAnalysis({ sessionId, activeClass, highlightCar })
                     ))}
                 </tbody>
             </table>
+            </div>
         </div>
     );
 }
