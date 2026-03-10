@@ -88,10 +88,33 @@ def init_db():
         run_at          TEXT DEFAULT (datetime('now'))
     );
 
+    CREATE TABLE IF NOT EXISTS pit_stops (
+        pit_id              INTEGER PRIMARY KEY,
+        session_id          INTEGER NOT NULL,
+        class               TEXT,
+        car_number          INTEGER NOT NULL,
+        driver_name         TEXT,
+        team_name           TEXT,
+        manufacturer        TEXT,
+        in_lap_number       INTEGER NOT NULL,
+        out_lap_number      INTEGER,
+        in_lap_time_ms      INTEGER,
+        out_lap_time_ms     INTEGER,
+        pit_time_ms         INTEGER,
+        median_lap_ms       INTEGER,
+        in_lap_delta_ms     INTEGER,
+        out_lap_delta_ms    INTEGER,
+        total_time_loss_ms  INTEGER,
+        FOREIGN KEY(session_id) REFERENCES sessions(session_id),
+        UNIQUE(session_id, car_number, in_lap_number)
+    );
+
     CREATE INDEX IF NOT EXISTS idx_lap_session   ON lap_data(session_id);
     CREATE INDEX IF NOT EXISTS idx_lap_car       ON lap_data(car_number);
     CREATE INDEX IF NOT EXISTS idx_lap_class     ON lap_data(class);
     CREATE INDEX IF NOT EXISTS idx_session_event ON sessions(event_id);
+    CREATE INDEX IF NOT EXISTS idx_pit_session   ON pit_stops(session_id);
+    CREATE INDEX IF NOT EXISTS idx_pit_car       ON pit_stops(car_number);
 
     """)
 

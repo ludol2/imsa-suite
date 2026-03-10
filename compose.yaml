@@ -1,6 +1,6 @@
 ﻿services:
   backend:
-    build: ./backend
+    build: ./race-backend
     container_name: imsa-backend
     volumes:
       - /volume1/docker/imsa/database:/app/database

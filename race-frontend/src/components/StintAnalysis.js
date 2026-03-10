@@ -29,11 +29,15 @@ export default function StintAnalysis({ sessionId, activeClass }) {
     }, [sessionId, activeClass]);
 
     async function load() {
-        const r = await getPitStints(sessionId, activeClass, selCar || null);
-        const data = r.data;
-        setStints(data);
-        if (selCar && data.length > 0) buildChart(data[0]);
-        else setChartData([]);
+        try {
+            const r = await getPitStints(sessionId, activeClass, selCar || null);
+            const data = r.data;
+            setStints(data);
+            if (selCar && data.length > 0) buildChart(data[0]);
+            else setChartData([]);
+        } catch (e) {
+            console.error(e);
+        }
     }
 
     function buildChart(carData) {
@@ -65,7 +69,7 @@ export default function StintAnalysis({ sessionId, activeClass }) {
 
             {chartData.length > 0 && (
                 <div style={{ background: '#111', border: '1px solid #2a2a2a', borderRadius: '6px', padding: '16px', marginBottom: '20px' }}>
-                    <div style={{ ...s.lbl, marginBottom: '10px' }}>Lap Time by Stint — #{selCar}</div>
+                    <div style={{ ...s.lbl, marginBottom: '10px' }}>Lap Time by Stint â€”ï¿½ #{selCar}</div>
                     <ResponsiveContainer width="100%" height={280}>
                         <LineChart data={chartData}>
                             <XAxis dataKey="lap" tick={{ fill: '#555', fontSize: 11 }} label={{ value: 'Lap in Stint', fill: '#555', fontSize: 11, position: 'insideBottom', offset: -2 }} />
@@ -81,6 +85,7 @@ export default function StintAnalysis({ sessionId, activeClass }) {
                 </div>
             )}
 
+            <div style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}>
             <table style={s.table}>
                 <thead>
                     <tr>
@@ -114,6 +119,7 @@ export default function StintAnalysis({ sessionId, activeClass }) {
                     )}
                 </tbody>
             </table>
+            </div>
         </div>
     );
 }

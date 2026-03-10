@@ -37,21 +37,4 @@ def health():
 
 if __name__ == '__main__':
     init_db()
-    # Add to app.py after init_db()
-    def auto_seed():
-        import json
-        season_file = os.environ.get('SEASON_FILE', '/app/schedule/events_current.json')
-        if not os.path.exists(season_file):
-            return
-
-        conn = get_db() if hasattr(app, 'get_db') else __import__('database').get_db()
-        cur  = conn.cursor()
-        cur.execute("SELECT COUNT(*) FROM events")
-        count = cur.fetchone()[0]
-
-        if count == 0:
-            logging.info("Events table empty - auto-seeding from season file")
-            # run seed logic here
-        conn.close()
-
     app.run(host='0.0.0.0', port=5000, debug=False)
